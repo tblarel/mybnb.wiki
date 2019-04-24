@@ -2,8 +2,8 @@
 
 ## `Users`
 
-|`username`|  |   |   |
-|`password`|  |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+|  Column Name | DataType  | Details  | 
+|---|---|---|---|---|
+|  `Users` | String  | Not Null, Unique  | 
+|   |   |   |
+|   |   |   |
