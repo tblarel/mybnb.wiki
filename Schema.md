@@ -21,7 +21,7 @@
 | `id` | integer | Primary Key, Not Null, Unique |
 | `title` | string  | Not Null, Indexed | 
 | `type` | string  | Not Null | 
-| `host_id` | integer  | Not Null, Indexed, Foreign Key | 
+| `user_id` | integer  | Not Null, Indexed, Foreign Key | 
 | `description` | text  |  Not Null |
 | `lat` | float  |  Not Null |
 | `long` | float  |  Not Null |
