@@ -2,8 +2,8 @@
 
 ## `Users`
 
-|`username`| ---  |   |   |
-|`password`| ---  |   |   |
+|`username`|  |   |   |
+|`password`|  |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
