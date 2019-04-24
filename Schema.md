@@ -4,6 +4,7 @@
 
 |  Column Name | DataType  | Details  | 
 |---|---|---|
-|  `Users` | String  | Not Null, Unique  | 
-|   |   |   |
+| `id` | Integer | Primary Key, Not Null, Unique |
+| `Username` | String  | Not Null, Unique  | 
+| `Password Digest` | String | Not Null  |
 |   |   |   |
