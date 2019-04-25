@@ -22,7 +22,7 @@
             id: 1,
             title: 'Calm Cabin', 
             type: 'House',
-            description: 'Quain Forrest Cabin',
+            description: 'Quaint Forrest Cabin',
             city: 'Aspen',
             lat: 60.30,
             long: -57.20,
