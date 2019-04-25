@@ -1,16 +1,16 @@
-```json
+```javascript
 {
-  "entities": {
-    "users": {
-        "1": {
-            "id": 1,
-            "email": 'tblarel@gmail.com',
-            "fname": 'Tristan',
-            "lname": 'Blarel',
-            "img_url": 'http://host.com/img/users/1'
+  entities: {
+    users: {
+        1: {
+            id: 1,
+            email: 'tblarel@gmail.com',
+            fname: 'Tristan',
+            lname: 'Blarel',
+            img_url: 'http://host.com/img/users/1'
         },
-        "2": {
-            "id": 2,
+        2: {
+            id: 2,
             email: 'elliot@appacademy.io',
             fname: 'Elliot',
             lname: 'Humphrey',
