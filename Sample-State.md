@@ -20,7 +20,7 @@
     spots: {
         1: {
             id: 1,
-            title: 'Calm Cabim', 
+            title: 'Calm Cabin', 
             type: 'House',
             description: 'Quain Forrest Cabin',
             city: 'Aspen',
