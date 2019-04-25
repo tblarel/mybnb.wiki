@@ -1,4 +1,4 @@
-![](https://i.imgur.com/0qslDrQ.png)
+![](https://i.imgur.com/LCS9TNv.png)
 # Welcome to the MyBnB wiki!
 
 
