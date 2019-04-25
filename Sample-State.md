@@ -109,12 +109,12 @@
         }
     },
     photos: {      
-      128: {
+      2: {
         id: 2,
         spot_id: 1,
         img_url: 'http://host.com/img/spots/2'
       },
-      287: {
+      3: {
         id: 3,
         spot_id: 2,
         img_url: 'http://host.com/img/spots/3'
