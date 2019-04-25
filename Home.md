@@ -1,4 +1,4 @@
-Welcome to the MyBnB wiki!
+# Welcome to the MyBnB wiki!
 
 [Schema](https://github.com/tblarel/MyBnB/wiki/Schema) 
 
