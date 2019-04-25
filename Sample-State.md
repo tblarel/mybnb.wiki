@@ -29,7 +29,8 @@
             price: 95,
             num_guests: 4,   
             num_beds: 2,
-            num_bedrooms: 2
+            num_bedrooms: 2,
+            avg_rating: 4.5
         },
         2: {
             id: 2,
@@ -42,7 +43,8 @@
             price: 140,
             num_guests: 8,   
             num_beds: 4,
-            num_bedrooms: 3
+            num_bedrooms: 3,
+            avg_rating: 4.7
         }
     },
     features: {      
@@ -109,12 +111,12 @@
         }
     },
     photos: {      
-      2: {
+      128: {
         id: 2,
         spot_id: 1,
         img_url: 'http://host.com/img/spots/2'
       },
-      3: {
+      287: {
         id: 3,
         spot_id: 2,
         img_url: 'http://host.com/img/spots/3'
