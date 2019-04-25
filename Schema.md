@@ -5,11 +5,11 @@
 |  Column Name | DataType  | Details  | 
 |---|---|---|
 | `id` | integer | Primary Key, Not Null, Unique |
-| `username` | string  | Not Null, Unique, Indexed | 
+| `email` | string  |  Not Null, Unique, Indexed |
 | `password_digest` | string | Not Null |
-| `email` | string  |  Not Null, Unique |
 | `fname` | string  |  Not Null |
 | `lname` | string  |  Not Null |
+| `img_url` | string  |   |
 | `session_token` | string  |  Not Null, Unique, Indexed |
 | `created_at` | datetime  |  Not Null |
 | `updated_at` | datetime  |  Not Null |
@@ -19,41 +19,74 @@
 |  Column Name | DataType  | Details  | 
 |---|---|---|
 | `id` | integer | Primary Key, Not Null, Unique |
-| `title` | string  | Not Null, Indexed | 
+| `title` | string  | Not Null | 
 | `type` | string  | Not Null | 
-| `user_id` | integer  | Not Null, Indexed, Foreign Key | 
+| `host_id` | integer  | Not Null, Foreign Key | 
 | `description` | text  |  Not Null |
+| `img_url` | string  |   |
 | `lat` | float  |  Not Null |
 | `long` | float  |  Not Null |
 | `price` | float  |  Not Null |
+| `city` | string | Not Null, Indexed | 
+| `address` | string | Not Null, Indexed, Unique | 
 | `num_bedrooms` | integer  |  Not Null |
 | `num_beds` | integer  |  Not Null |
 | `num_guest` | integer  |  Not Null |
 | `created_at` | datetime  |  Not Null |
 | `updated_at` | datetime  |  Not Null |
 
+`host_id` foreign key from Users table
+
+
+## `Features`
+
+|  Column Name | DataType  | Details  | 
+|---|---|---|
+| `id` | integer | Primary Key, Not Null, Unique |
+| `name` | string |  Not Null |
+| `img_url` | string | Not Null |
+
+## `Spot_Features`
+
+|  Column Name | DataType  | Details  | 
+|---|---|---|
+| `id` | integer | Primary Key, Not Null, Unique |
+| `feature_id` | integer | Not Null, Foreign Key |
+| `spot_id` | integer | Not Null, Foreign Key |
+
+`feature_id` foreign key from Features table
+`spot_id` foreign key from Spots table
+
+
 ## `Reviews`
 
 |  Column Name | DataType  | Details  | 
 |---|---|---|
 | `id` | integer | Primary Key, Not Null, Unique |
-| `user_id` | integer  | Not Null, Indexed, Foreign Key | 
-| `spot_id` | integer  | Not Null, Indexed, Foreign Key | 
+| `user_id` | integer  | Not Null, Foreign Key | 
+| `spot_id` | integer  | Not Null, Foreign Key, Indexed | 
 | `body` | text | Not Null |
 | `score` | integer  |  Not Null |
 | `created_at` | datetime  |  Not Null |
 | `updated_at` | datetime  |  Not Null |
+
+`guest_id` foreign key from Users table
+`spot_id` foreign key from Spots table
 
 ## `Rentals`
 
 |  Column Name | DataType  | Details  | 
 |---|---|---|
 | `id` | integer | Primary Key, Not Null, Unique |
-| `user_id` | integer  | Not Null, Indexed, Foreign Key | 
-| `spot_id` | integer  | Not Null, Indexed, Foreign Key | 
-| `start` | date | Not Null |
-| `end` | date  |  Not Null |
+| `host_id` | integer  | Not Null, Foreign Key | 
+| `guest_id` | integer  | Not Null, Foreign Key | 
+| `spot_id` | integer  | Not Null, Foreign Key | 
+| `start` | datetime | Not Null |
+| `end` | datetime  |  Not Null |
 | `num_guest` | integer  |  Not Null |
 | `created_at` | datetime  |  Not Null |
 | `updated_at` | datetime  |  Not Null |
 
+`host_id` foreign key from Users table
+`guest_id` foreign key from Users table
+`spot_id` foreign key from Spots table
