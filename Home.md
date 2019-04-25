@@ -1,6 +1,8 @@
+![](https://i.imgur.com/0qslDrQ.png)
+
+
 # Welcome to the MyBnB wiki!
 
-![](https://i.imgur.com/0qslDrQ.png)
 
 [Schema](https://github.com/tblarel/MyBnB/wiki/Schema) 
 
