@@ -23,7 +23,6 @@
 | `type` | string  | Not Null | 
 | `host_id` | integer  | Not Null, Foreign Key | 
 | `description` | text  |  Not Null |
-| `img_url` | string  |   |
 | `lat` | float  |  Not Null |
 | `long` | float  |  Not Null |
 | `price` | float  |  Not Null |
@@ -56,6 +55,18 @@
 
 `feature_id` foreign key from Features table
 `spot_id` foreign key from Spots table
+
+
+## `Images`
+
+|  Column Name | DataType  | Details  | 
+|---|---|---|
+| `id` | integer | Primary Key, Not Null, Unique |
+| `spot_id` | integer | Not Null, Foreign Key |
+| `img_url` | string | Not Null |
+
+`spot_id` foreign key from Spots table
+
 
 
 ## `Reviews`
