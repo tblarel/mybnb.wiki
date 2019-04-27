@@ -73,7 +73,7 @@
 `guest_id` foreign key from Users table
 `spot_id` foreign key from Spots table
 
-## `Rentals`
+## `Bookings`
 
 |  Column Name | DataType  | Details  | 
 |---|---|---|
