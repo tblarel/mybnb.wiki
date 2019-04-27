@@ -110,7 +110,7 @@
             rating: 1
         }
     },
-    photos: {      
+    images: {      
       128: {
         id: 2,
         spot_id: 1,
