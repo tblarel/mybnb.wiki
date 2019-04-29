@@ -2,8 +2,11 @@
 ## Welcome to the wiki!
 
 
+
+
 [Schema](https://github.com/tblarel/MyBnB/wiki/Schema) 
 
+[MVP List](https://github.com/tblarel/mybnb/wiki/MVP-List)
 
 [Sample State](https://github.com/tblarel/mybnb/wiki/Sample-State)
 
