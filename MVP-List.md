@@ -11,14 +11,14 @@ Mybnb is a clone of Airbnb, a travel app that pairs hosts and their homes with t
 * View all hosted spots 
 * Users can see spot photos and features
 
-## 4. Search - 5.05.2019 : 2 days
+## 4. Search - 05.05.2019 : 2 days
 * Users can search by location (Google Maps integration)
 * Users can filter by date and features
 
-## 5. Bookings - 5.07.2019 : 2 days
+## 5. Bookings - 05.07.2019 : 2 days
 * Logged in users can 'book' available spots
 
-## 6. Reviews - 5.08.2019 : 2 days
+## 6. Reviews - 05.08.2019 : 2 days
 * Users can leave reviews of spots they have booked
 
 ## 8. Production README - 05.09.2019 : 0.5 days
