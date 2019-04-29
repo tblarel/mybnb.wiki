@@ -9,7 +9,6 @@
 | `password_digest` | string | Not Null |
 | `fname` | string  |  Not Null |
 | `lname` | string  |  Not Null |
-| `img_url` | string  |   |
 | `session_token` | string  |  Not Null, Unique, Indexed |
 | `created_at` | datetime  |  Not Null |
 | `updated_at` | datetime  |  Not Null |
@@ -43,7 +42,6 @@
 |---|---|---|
 | `id` | integer | Primary Key, Not Null, Unique |
 | `name` | string |  Not Null |
-| `img_url` | string | Not Null |
 
 ## `Spot_Features`
 
@@ -63,7 +61,6 @@
 |---|---|---|
 | `id` | integer | Primary Key, Not Null, Unique |
 | `spot_id` | integer | Not Null, Foreign Key |
-| `img_url` | string | Not Null |
 
 `spot_id` foreign key from Spots table
 
@@ -89,7 +86,6 @@
 |  Column Name | DataType  | Details  | 
 |---|---|---|
 | `id` | integer | Primary Key, Not Null, Unique |
-| `host_id` | integer  | Not Null, Foreign Key | 
 | `guest_id` | integer  | Not Null, Foreign Key | 
 | `spot_id` | integer  | Not Null, Foreign Key | 
 | `start` | datetime | Not Null |
