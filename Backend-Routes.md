@@ -7,5 +7,5 @@
 
 ## `users`
 
-* `GET /api/users/:id`  - user profile
 * `POST /api/users`  - sign up
+* `GET /api/users/:id`  - user profile
