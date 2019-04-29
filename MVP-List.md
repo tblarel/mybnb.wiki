@@ -21,7 +21,7 @@ Mybnb is a clone of Airbnb, a travel app that pairs hosts and their homes with t
 ## 6. Reviews - 05.08.2019 : 2 days
 * Users can leave reviews of spots they have booked
 
-## 8. Production README - 05.09.2019 : 0.5 days
+## 7. Production README - 05.09.2019 : 0.5 days
 * Documentation of app
 
 
