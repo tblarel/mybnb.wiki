@@ -47,6 +47,18 @@
             avgRating: 4.7
         }
     },
+    spotFeatures: {      
+        1: {
+            id: 1,
+            spotId: 
+            featureIds: [1,2,4]
+        },
+        2: {
+            id: 2,
+            spotId: 2,
+            featureIds: [3,4,5]
+        },
+
     features: {      
         1: {
             id: 1,
@@ -59,17 +71,17 @@
             imgUrl: 'http: //host.com/img/amenities/2'
         },
         3: {
-            id: 2,
+            id: 3,
             name: 'Kitchen'
             imgUrl: 'http://host.com/img/amenities/3'
         },
         4: {
-            id: 3,
+            id: 4,
             name: 'Laundry'
             imgUrl: 'http://host.com/img/amenities/4'
         },
         5: {
-            id: 4,
+            id: 5,
             name: 'TV'
             imgUrl: 'http://host.com/img/amenities/5'
         }  
