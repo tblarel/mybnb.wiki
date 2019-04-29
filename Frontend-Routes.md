@@ -4,7 +4,7 @@ Mybnb is a Single Page Application organized as follows:
 
 * `Root`
   * `App`
-  * * `NavBar`
+    * `NavBar`
     * (Main component to be rendered)
     * `Footer`
 
