@@ -17,6 +17,7 @@ Mybnb is a clone of Airbnb, a travel app that pairs hosts and their homes with t
 
 ## 5. Bookings - 05.07.2019 : 2 days
 * Logged in users can 'book' available spots
+* Logged in users can create, view, edit, and delete their bookings
 
 ## 6. Reviews - 05.08.2019 : 2 days
 * Users can leave reviews of spots they have booked
