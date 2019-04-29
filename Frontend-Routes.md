@@ -3,10 +3,10 @@
 Mybnb is a Single Page Application organized as follows:
 
 * `Root`
-* * `App`
-* * * `NavBar`
-* * * (Main component to be rendered)
-* * * `Footer`
+  * `App`
+  * * `NavBar`
+    * (Main component to be rendered)
+    * `Footer`
 
 The following routes are defined in `App` and control the rendering of components between the `NavBar` and `Footer`: 
 
