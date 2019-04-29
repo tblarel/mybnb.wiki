@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/8xIGwnO.png)
 ## Welcome to the wiki!
 
-[# Live App](#)
+#[Live App](#)
 
 -----------------------------
 
