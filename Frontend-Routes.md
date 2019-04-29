@@ -5,38 +5,38 @@ Mybnb is a Single Page Application organized as follows:
 * `Root`
   * `App`
     * `NavBar`
-    * (Main component to be rendered)
+    * (component(s) to be rendered)
     * `Footer`
 
 The following routes are defined in `App` and control the rendering of components between the `NavBar` and `Footer`: 
 
 * `/`
-* * Landing Page
+  * Landing Page
 
 * `/users/:id`
-* * ProfileComponent
+  * ProfileComponent
 
 * `/spots`
-* * SpotsIndex
-* * * SpotIndexElement
-* * * MapComponent
+  * SpotsIndex
+    * SpotIndexElement
+    * MapComponent
 
 * `/spots/:id`
-* * SpotShow
+  * SpotShow
 
 * `/spots/new`
-* * CreateSpotForm
+  * CreateSpotForm
 
 * `/spots/:id/edit`
-* * EditSpotForm
+  * EditSpotForm
 
 * `/spots/:id/booking`
-* * BookingForm
+  * BookingForm
 
 * `/spots/:id/review`
-* * ReviewForm
+  * ReviewForm
 
 * `/bookings`
-* * BookingsIndex
+  * BookingsIndex
 
 
