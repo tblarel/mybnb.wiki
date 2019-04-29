@@ -10,3 +10,5 @@
 
 [Sample State](https://github.com/tblarel/mybnb/wiki/Sample-State)
 
+[Backend Routes](https://github.com/tblarel/mybnb/wiki/Backend-Routes)
+
