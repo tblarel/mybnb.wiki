@@ -50,7 +50,7 @@
     spotFeatures: {      
         1: {
             id: 1,
-            spotId: 
+            spotId: 1,
             featureIds: [1,2,4]
         },
         2: {
