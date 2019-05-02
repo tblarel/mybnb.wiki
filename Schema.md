@@ -20,7 +20,8 @@
 | `id` | integer | Primary Key, Not Null, Unique |
 | `title` | string  | Not Null | 
 | `type` | string  | Not Null | 
-| `host_id` | integer  | Not Null, Foreign Key | 
+| `host_id` | integer  | Not Null, Foreign Key |
+| `loc_id` | integer  | Not Null, Foreign Key |  
 | `description` | text  |  Not Null |
 | `lat` | float  |  Not Null |
 | `long` | float  |  Not Null |
@@ -34,7 +35,18 @@
 | `updated_at` | datetime  |  Not Null |
 
 `host_id` foreign key from Users table
+`loc_id` foreign key from Locations table
 
+## `Locations`
+
+|  Column Name | DataType  | Details  | 
+|---|---|---|
+| `id` | integer | Primary Key, Not Null, Unique |
+| `name` | string |  Not Null |
+| `lat` | float  |  Not Null |
+| `long` | float  |  Not Null |
+| `created_at` | datetime  |  Not Null |
+| `updated_at` | datetime  |  Not Null |
 
 ## `Features`
 
@@ -42,6 +54,8 @@
 |---|---|---|
 | `id` | integer | Primary Key, Not Null, Unique |
 | `name` | string |  Not Null |
+| `created_at` | datetime  |  Not Null |
+| `updated_at` | datetime  |  Not Null |
 
 ## `Spot_Features`
 
