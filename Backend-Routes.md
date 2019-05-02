@@ -23,6 +23,11 @@
 * `DELETE /api/spots/:id`  - remove a spot
 * `POST /api/spots`  - create and add a new spot
 
+## `locations`
+
+* `GET /api/locations`  - get all locations 
+* `GET /api/locations/:id`  - get location by id (view all spots for that loc)
+
 ## `bookings`
 
 * `GET /api/bookings`  - get all bookings (filtered by current_user or spot)
